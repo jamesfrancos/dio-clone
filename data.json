@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "nome": "thiago",
+      "email": "thiago123@gmail.com",
+      "senha": "1234",
+      "id": "a1d0"
+    },
+    {
+      "id": "8e25",
+      "nome": "hebert richards",
+      "email": "hebert123@gmail.com",
+      "senha": "1234"
+    }
+  ]
+}
