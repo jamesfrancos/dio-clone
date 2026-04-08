@@ -35,6 +35,3 @@ export default function Header({authenticated}) {
     </HeaderContainer>
   )
 }
-
-//<input id="search" placeholder="Buscar"></input>
-//<img src="user.png" id="user_img"></img>
